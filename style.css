@@ -1,4 +1,4 @@
-Change button background color./* Page Styling */
+/* Page Styling */
 
 body {
     font-family: Arial, sans-serif;
@@ -42,11 +42,11 @@ h3 {
 /* Primary Button */
 
 .primary-btn {
-    background-color: #2563eb;
+    background-color: rgb(31, 31, 31);
     color: white;
     border: none;
     padding: 12px 24px;
-    border-radius: 6px;
+    border-radius: 9999px;
     font-size: 16px;
     cursor: pointer;
     transition: background-color 0.2s ease;
@@ -55,23 +55,23 @@ h3 {
 /* Primary Hover */
 
 .primary-btn:hover:not(:disabled) {
-    background-color: #1d4ed8;
+    background-color: rgb(53, 53, 53);
 }
 
 /* Primary Active */
 
 .primary-btn:active:not(:disabled) {
-    background-color: #1e40af;
+    background-color: rgb(67, 67, 67);
 }
 
 /* Secondary Button */
 
 .secondary-btn {
     background-color: white;
-    color: #2563eb;
-    border: 1px solid #2563eb;
+    color: rgb(31, 31, 31);
+    border: 1px solid rgb(118, 118, 118 );
     padding: 12px 24px;
-    border-radius: 6px;
+    border-radius: 9999px;
     font-size: 16px;
     cursor: pointer;
     transition: background-color 0.2s ease;
@@ -80,27 +80,28 @@ h3 {
 /* Secondary Hover */
 
 .secondary-btn:hover {
-    background-color: #eff6ff;
+    background-color: rgb(245, 245, 245);
 }
 
 /* Secondary Active */
 
 .secondary-btn:active {
-    background-color: #dbeafe;
+    background-color: rgb(237, 237, 237);
 }
 
 /* Keyboard Focus */
 
 .primary-btn:focus-visible,
 .secondary-btn:focus-visible {
-    outline: 3px solid #93c5fd;
+    outline: 3px solid rgb(31, 31, 31);
     outline-offset: 3px;
 }
 
 /* Disabled Button */
 
 .primary-btn:disabled {
-    background-color: #cbd5e1;
-    color: #64748b;
+    background-color: rgb(237, 237, 237);
+    color: rgb(12, 8, 8, 0.38);
+    border: 1px solid rgb(226, 226, 226);
     cursor: not-allowed;
 }
